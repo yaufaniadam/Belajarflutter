@@ -1,0 +1,23 @@
+name: simple_todo_app
+description: A simple Flutter To-Do List app with SQLite storage.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # sqflite: A Flutter plugin for SQLite, a self-contained, high-reliability, embedded, SQL database engine.
+  sqflite: ^2.3.0
+  # path: A cross-platform path manipulation library. Used to join paths for the database file.
+  path: ^1.8.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
